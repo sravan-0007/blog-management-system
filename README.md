@@ -6,7 +6,7 @@ A full-stack Blog Management System built using **Django**, **Django REST Framew
 
 ## Project Overview
 
-The system allows authenticated users to create, view, update, and delete their own blog posts, view posts created by other users, and interact through comments. Administrators manage users through Django Admin and have read-only access to the blog interface.
+The system allows authenticated users to create, view, update, and delete their own blog posts, browse blog posts created by other users, and add, edit, and delete their own comments. Administrators can create and manage users through the Django Admin dashboard, while role-based access control ensures that users can modify only the content they have created.
 
 ---
 
